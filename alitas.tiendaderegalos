@@ -1,0 +1,2354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>ALITAS CATÁLOGO</title>
+    <meta content name="description">
+    <meta content name="keywords">
+
+    <!-- Favicons -->
+    <link href="assets/img/favicon.png" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet">
+
+    <!-- Vendor CSS Files -->
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css"
+      rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+    <!-- Main CSS File -->
+    <link href="assets/css/main.css" rel="stylesheet">
+
+    <!-- =======================================================
+  * Template Name: MyResume
+  * Template URL: https://bootstrapmade.com/free-html-bootstrap-template-my-resume/
+  * Updated: Jun 29 2024 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+  </head>
+
+  <body class="index-page">
+
+    <header id="header"
+      class="header d-flex flex-column justify-content-center">
+
+      <i class="header-toggle d-xl-none bi bi-list"></i>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="#hero" class="active"><i
+                class="bi bi-house navicon"></i><span>PORTADA</span></a></li>
+          <li><a href="#resume"><i
+                class="bi bi-newspaper navicon"></i><span>SECCIONES</span></a></li>
+          <li><a href="#portfolio"><i
+                class="bi bi-images navicon"></i><span>HOGAR</span></a></li>
+          <li><a href="#tdigital"><i
+                class="bi bi-phone navicon"></i><span>ARTÌCULOS DE MADERA</span></a></li>
+          <li><a href="#robot"><i
+                class="bi bi-robot navicon"></i><span>PIÑATERA</span></a></li>
+          <li><a href="#about"><i
+                class="bi bi-person navicon"></i><span>MATERIALES ESCOLARES</span></a></li>
+                <li><a href="#about"><i
+                class="bi bi-person navicon"></i><span>BISUTERÍA</span></a></li>
+                <li><a href="#about"><i
+                class="bi bi-person navicon"></i><span>CONFITURAS Y BEBIDAS</span></a></li>
+                <li><a href="#about"><i
+                class="bi bi-person navicon"></i><span>MISELÁNEA</span></a></li>
+                <li><a href="#about"><i
+                class="bi bi-person navicon"></i><span>COMBOS></a></li>
+          <li><a href="#contact"><i
+                class="bi bi-envelope navicon"></i><span>CONTACTO</a></li>
+        </ul>
+      </nav>
+
+    </header>
+
+    <main class="main">
+
+      <!-- Hero Section -->
+      <section id="hero"
+        class="hero section light-background ">
+
+        <img src="assets/img/hero.jpg" alt>
+        
+
+        <div class="container hero-container" data-aos="zoom-out">
+          <div class="row justify-content-center">
+            <div class="col-lg-9">
+              <h2>ALITAS
+              <h1> <span class="typed"
+                  data-typed-items="Regalos que llenan el corazón,Detalles que crean momentos inolvidables"
+                                   class="typed-cursor typed-cursor--blink"
+                  aria-hidden="true"></span></h1>
+
+            </div>
+          </div>
+
+        </div>
+        <div class="social-links position-absolute top-0 right-0">
+          <a href="#"><i class="bi bi-twitter-x"></i></a>
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-linkedin"></i></a>
+        </div>
+
+      </section><!-- /Hero Section -->
+
+      <!-- Resume Section -->
+      <section id="resume" class="resume section">
+
+        <div class="container-fluid px-4 section-title" data-aos="fade-up">
+          <h2>SECCIONES</h2>
+          <p>Descubre nuestra amplia cartera de productos personalizados, útiles, variados, y sobre todo, para que llenes tus espacios y tu vida con detalles y amor</p>
+        </div>
+
+        <div class="container container-fluid">
+          <div class="row gy-4">
+
+            <!-- Tarjeta 1 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/Untitled.png"
+                    alt="HOGAR">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">HOGAR <i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+           <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ARTÍCULOS DE MADERA/madera.jpg"
+                    alt="ARTÍCULOS DE MADERA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">ARTÍCULOS DE MADERA <i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 3 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/imagenes de fondos/hgrt.jpg"
+                    alt="PIÑATERA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">PIÑATERA <i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+            <!-- Tarjeta 4 -->
+             <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES ESCOLARES/portaminas.jpg"
+                    alt="MATERIALES ESCOLARES">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">MATERIALES ESCOLARES <i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+                        <!-- Tarjeta 1 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/BISUTERIA.png"
+                    alt="BISUTERÍA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">BISUTERÍA <i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+           <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/masonry-portfolio/masonry-portfolio-2.jpg"
+                    alt="CONFITURAS Y BEBIDAS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">CONFITURAS Y BEBIDAS <i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 3 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/masonry-portfolio/masonry-portfolio-3.jpg"
+                    alt="MISELÁNEA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">MISELÁNEA <i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+            <!-- Tarjeta 4 -->
+             <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/COMBOS/combos 1.jpg"
+                    alt="COMBOS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">COMBOS <i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+            
+
+
+<!-- Resume Section -->
+      <section id="resume" class="resume section">
+
+        <div class="container-fluid px-4 section-title" data-aos="fade-up">
+          <h2>ÚTILES DEL HOGAR</h2>
+          <p>ARTÍCULOS VARIADOS DE COCINA</p>
+        </div>
+
+        <div class="container container-fluid">
+          <div class="row gy-4">
+
+            <!-- Tarjeta 1 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES DEL HOGAR/termo pack.jpg"
+                    alt="HOGAR">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Termo packs <i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+           <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES DEL HOGAR/canasta plastica1.jpg"
+                    alt="ARTÍCULOS DE MADERA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Canasta Plástica <i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 3 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES DEL HOGAR/esponajas.jpg"
+                    alt="PIÑATERA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Esponjas de Cocina <i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+            <!-- Tarjeta 4 -->
+             <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES DEL HOGAR/juego de instrumentos de cocina.jpeg"
+                    alt="MATERIALES ESCOLARES">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Instrumentos de Cocina<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+                        <!-- Tarjeta 1 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES DEL HOGAR/conjunto de cesticas.jpg"
+                    alt="BISUTERÍA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Conjunto de Cestas de plástico  <i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+           <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES DEL HOGAR/embudo.jpg"
+                    alt="CONFITURAS Y BEBIDAS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Embudo amarillo<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 3 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES DEL HOGAR/embudo 21.jpg"
+                    alt="MISELÁNEA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Embudo azul <i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+            <!-- Tarjeta 4 -->
+             <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES DEL HOGAR/canasta plastica1.jpg"
+                    alt="COMBOS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Canasta Plástica <i 500$ 
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+             <p>PLATOS
+        </div>
+
+        <div class="container container-fluid">
+          <div class="row gy-4">   
+            <!-- Tarjeta 1 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES DEL HOGAR/plato1.jpg"
+                    alt="BISUTERÍA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">500$ <i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+           <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES DEL HOGAR/plato2.jpg"
+                    alt="CONFITURAS Y BEBIDAS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">500$ <i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 3 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES DEL HOGAR/plato 3.jpg"
+                    alt="MISELÁNEA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">500$ <i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+            <!-- Tarjeta 4 -->
+             <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES DEL HOGAR/plato 4.jpg"
+                    alt="COMBOS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">500$ <i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+                       <!-- Tarjeta 1 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES DEL HOGAR/plato 5.jpg"
+                    alt="BISUTERÍA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">500$ <i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+ <p>POZUELOS
+        </div>
+
+        <div class="container container-fluid">
+          <div class="row gy-4">
+            <!-- Tarjeta 2 -->
+           <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES DEL HOGAR/juego de pozuelos rosa.jpg"
+                    alt="CONFITURAS Y BEBIDAS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"> </i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Conjunto de Pozuelos Rosa<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 3 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES DEL HOGAR/pozuelo .jpg"
+                    alt="MISELÁNEA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Pozuelos DUOAO<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+            <!-- Tarjeta 4 -->
+             <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES DEL HOGAR/pozuelo 3.jpg"
+                    alt="COMBOS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Pozuelo<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+                                    <!-- Tarjeta 1 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES DEL HOGAR/pozuelosss.jpg"
+                    alt="BISUTERÍA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Pozuelos Varios<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+           <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES DEL HOGAR/juego de pozuelitos 2.jpg"
+                    alt="CONFITURAS Y BEBIDAS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Juego de Pozuelitos redondos<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 3 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES DEL HOGAR/juego de pozuelitos.jpg"
+                    alt="MISELÁNEA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Juego de pozuelitos<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+            <p>JUEGOS DE TAZAS
+            <!-- Tarjeta 4 -->
+             <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES DEL HOGAR/juego de tazas.jpg"
+                    alt="COMBOS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Juego de tazas<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+ <!-- Tarjeta 3 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES DEL HOGAR/juego de tazas 2.jpg"
+                    alt="MISELÁNEA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Juego de tazas<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+            <!-- Tarjeta 4 -->
+             <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES DEL HOGAR/juego de tazas 3.jpg"
+                    alt="COMBOS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Juego de tazas<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+                                    <!-- Tarjeta 1 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES DEL HOGAR/juego de tazas 4.jpg"
+                    alt="BISUTERÍA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Juego de tazas<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+           <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES DEL HOGAR/taza1.jpg"
+                    alt="CONFITURAS Y BEBIDAS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Juego de tazas<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 3 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES DEL HOGAR/taza 2.jpg"
+                    alt="MISELÁNEA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Juego de tazas<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+          Resume Section -->
+      <section id="resume" class="resume section">
+
+        <div class="container-fluid px-4 section-title" data-aos="fade-up">
+          <h2>ARTÍCULOS DE MADERA</h2>
+          <p>Descubre la elegancia con nuestras ofertas en artículos de madera</p>
+        </div>
+
+        <div class="container container-fluid">
+          <div class="row gy-4">
+
+            <!-- Tarjeta 1 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ARTÍCULOS DE MADERA/madera.jpg"
+                    alt="HOGAR">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Porta Vela elegante<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+           <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ARTÍCULOS DE MADERA/IMG-20250711-WA0039.jpg"
+                    alt="ARTÍCULOS DE MADERA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">nombre de artículo<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 3 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ARTÍCULOS DE MADERA/IMG-20250711-WA0040.jpg"
+                    alt="PIÑATERA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Piezas de Madera<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+            <!-- Tarjeta 4 -->
+             <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ARTÍCULOS DE MADERA/IMG-20250711-WA0041.jpg"
+                    alt="MATERIALES ESCOLARES">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Cajitas de Madera personalizadas<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+            
+      <section id="resume" class="resume section">
+
+        <div class="container-fluid px-4 section-title" data-aos="fade-up">
+          <h2>PIÑATERA</h2>
+          <p>Celebra tus festividades con artículos útiles y decoraciones para crear momentos inolvidables</p>
+        </div>
+
+        <div class="container container-fluid">
+          <div class="row gy-4">
+
+                        <!-- Tarjeta 1 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/PIÑATERA/24fdbcbacc21918c023364352ea43ccb.jpg"
+                    alt="BISUTERÍA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Velas de chispas<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+           <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/PIÑATERA/293f62782b3cb5b80702fc5c0d0b4698.jpg"
+                    alt="CONFITURAS Y BEBIDAS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Velitas de Cumpleaños<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 3 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/PIÑATERA/5b8b4e5e71864ae24de4081152de58f8.jpg"
+                    alt="MISELÁNEA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Velas de Vengala<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+            <!-- Tarjeta 4 -->
+             <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/PIÑATERA/IMG_20250711_181102.jpg"
+                    alt="COMBOS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Velas con número<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+ <!-- Tarjeta 1 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/PIÑATERA/fa399b37b1ceb68630011e0a5f5c8b5b.jpg"
+                    alt="BISUTERÍA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Vasitos desechables<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+                 <!-- Tarjeta 3 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/PIÑATERA/447c85a7e31add15b8b6b6a5d89a5066.jpg"
+                    alt="MISELÁNEA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Bandejitas<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+       
+
+       
+            <!-- Tarjeta 4 -->
+             <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/PIÑATERA/cucharitas.jpg"
+                    alt="COMBOS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Cucharas plásticas<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+                 <!-- Tarjeta 2 -->
+           <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/PIÑATERA/gfb.jpg"
+                    alt="CONFITURAS Y BEBIDAS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Globos de Letras y Números<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+                    <!-- Tarjeta 1 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/PIÑATERA/globos corazones.jpg"
+                    alt="BISUTERÍA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Globos de Corazones<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+           <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/PIÑATERA/Screenshot_2025-07-19-15-56-57-566_com.zzkko-edit.jpg"
+                    alt="CONFITURAS Y BEBIDAS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Petalos<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+Resume Section -->
+      <section id="resume" class="resume section">
+
+        <div class="container-fluid px-4 section-title" data-aos="fade-up">
+          <h2>MATERIALES ESCOLARES</h2>
+          <p>Encuentra todo lo que necesitas para la vuelta a clases en nuestra tienda!</p>
+        </div>
+
+        <div class="container container-fluid">
+          <div class="row gy-4">
+
+                        <!-- Tarjeta 1 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES ESCOLARES/portaminas.jpg"
+                    alt="BISUTERÍA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Portaminas<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+           <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES ESCOLARES/portaminas 2.jpg"
+                    alt="CONFITURAS Y BEBIDAS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Portaminas<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+             <!-- Tarjeta 1 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES ESCOLARES/plumones colores.jpeg"
+                    alt="BISUTERÍA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Plumones de colores<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+           <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES ESCOLARES/plu negro.jpeg"
+                    alt="CONFITURAS Y BEBIDAS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Plumones permanentes negros<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+             <!-- Tarjeta 1 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES ESCOLARES/libreta de notas.jpg"
+                    alt="BISUTERÍA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Libretas de Notas<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+           <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES ESCOLARES/libretas starmate.jpg"
+                    alt="CONFITURAS Y BEBIDAS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Libretas STARMATE<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+                         <!-- Tarjeta 1 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES ESCOLARES/goma.jpg"
+                    alt="BISUTERÍA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Pegamento<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+           <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/siliconass.jpg"
+                    alt="CONFITURAS Y BEBIDAS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Silicona<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+                          <!-- Tarjeta 1 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES ESCOLARES/pegat.jpg"
+                    alt="BISUTERÍA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Pegatinas<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+           <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES ESCOLARES/pegatinas.jpg"
+                    alt="CONFITURAS Y BEBIDAS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Pegatinas<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+              <!-- Tarjeta 2 -->
+           <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES ESCOLARES/pegatinass.jpg"
+                    alt="CONFITURAS Y BEBIDAS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Pegatinas<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+              <!-- Tarjeta 2 -->
+           <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES ESCOLARES/IMG-20250721-WA0302.jpeg"
+                    alt="CONFITURAS Y BEBIDAS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Sacapuntas<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+<p>DISEÑOS DE CONJUNTOS DE MOCHILA</p>
+            <!-- Tarjeta 3 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES ESCOLARES/mochila rosa de stich.jpg"
+                    alt="MISELÁNEA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Juego de Mochila<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+            <!-- Tarjeta 4 -->
+             <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES ESCOLARES/mochila.jpg"
+                    alt="COMBOS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Juego de Mochila<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+ <!-- Tarjeta 1 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES ESCOLARES/mochila rosa de hellpo.jpg"
+                    alt="BISUTERÍA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Juego de Mochila<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+                 <!-- Tarjeta 3 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES ESCOLARES/moch princ.jpg"
+                    alt="MISELÁNEA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Juego de Mochila<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+       
+
+       
+            <!-- Tarjeta 4 -->
+             <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/ÚTILES ESCOLARES/IMG_20250717_123704.jpg"
+                    alt="COMBOS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Juego de Mochila<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+      <section id="resume" class="resume section">
+
+        <div class="container-fluid px-4 section-title" data-aos="fade-up">
+          <h2>BISUTERÍA</h2>
+          <p>Accesorios y detalles personalizados para complementar tu estilo, lo encuentras con nosotros</p>
+        </div>
+
+        <div class="container container-fluid">
+          <div class="row gy-4">
+<p>CARTERAS</p>
+        </div>
+
+        <div class="container container-fluid">
+          <div class="row gy-4">
+                        <!-- Tarjeta 1 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/BISUTERÍA/IMG-20250721-WA0560.jpg"
+                    alt="BISUTERÍA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Carteras<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+           <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/BISUTERÍA/IMG-20250721-WA0561.jpg"
+                    alt="CONFITURAS Y BEBIDAS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Carteras<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+             <!-- Tarjeta 1 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/BISUTERÍA/IMG-20250721-WA0562.jpg"
+                    alt="BISUTERÍA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Carteras<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+           <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/BISUTERÍA/IMG-20250721-WA0564.jpg"
+                    alt="CONFITURAS Y BEBIDAS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Carteras<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+      <section id="resume" class="resume section">
+
+        <div class="container-fluid px-4 section-title" data-aos="fade-up">
+          <h2>CONFITURAS Y BEBIDAS</h2>
+          <p>Una experiencia de sabor y dulzura</p>
+        </div>
+
+        <div class="container container-fluid">
+          <div class="row gy-4">
+
+                        <!-- Tarjeta 1 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/CONFITURAS Y BEBIDAS/f29de2cf249de7999a9a5f7a2232717e.jpg"
+                    alt="BISUTERÍA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Paquete de Cafe Sello Rojo<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+      <section id="resume" class="resume section">
+
+        <div class="container-fluid px-4 section-title" data-aos="fade-up">
+          <h2>MISELÁNEA</h2>
+          <p>Variedad de productos a tu alcance
+  
+          </p>
+        </div>
+
+        <div class="container container-fluid">
+          <div class="row gy-4">
+            <!-- Tarjeta 2 -->
+           <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/MISELÁNEA/IMG-20250616-WA0622.jpg"
+                    alt="CONFITURAS Y BEBIDAS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Juego de Cuadros con Rosas<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+            <!-- Tarjeta 2 -->
+           <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/MISELÁNEA/IMG_20250622_125039.jpg"
+                    alt="CONFITURAS Y BEBIDAS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Cuadros de Fotos<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+            <P>BOLSAS DE NAYLON</P>
+             <!-- Tarjeta 1 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/MISELÁNEA/IMG-20250710-WA1366.jpg"
+                    alt="BISUTERÍA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Bolsas de Naylon<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+           <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/MISELÁNEA/IMG-20250710-WA1367.jpg"
+                    alt="CONFITURAS Y BEBIDAS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Bolsas de Naylon<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+            <!-- Tarjeta 1 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/MISELÁNEA/IMG-20250710-WA1368.jpg"
+                    alt="BISUTERÍA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Bolsas de Naylon<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+           <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/MISELÁNEA/IMG_20250711_164642.jpg"
+                    alt="CONFITURAS Y BEBIDAS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Bolsas de Naylon<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+                <!-- Tarjeta 1 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/MISELÁNEA/IMG-20250710-WA1370.jpg"
+                    alt="BISUTERÍA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Bolsas de Naylon<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            
+            <p>DECORACIONES DE CERAMICA</p>
+            <!-- Tarjeta 1 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/MISELÁNEA/IMG_20250622_125056.jpg"
+                    alt="BISUTERÍA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Decoraciones de Ceramica<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+           <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/MISELÁNEA/IMG_20250622_125118.jpg"
+                    alt="CONFITURAS Y BEBIDAS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Decoraciones de Ceramica<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+           <!-- Tarjeta 1 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/MISELÁNEA/IMG_20250622_125127.jpg"
+                    alt="BISUTERÍA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Decoraciones de Ceramica<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+           <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/MISELÁNEA/IMG_20250622_125719.jpg"
+                    alt="CONFITURAS Y BEBIDAS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Decoraciones de Ceramica<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+            
+           </div>
+       
+      <section id="resume" class="resume section">
+
+        <div class="container-fluid px-4 section-title" data-aos="fade-up">
+          <h2>COMBOS</h2>
+          <p>Regala un detelle de ensueno, un momento magico
+  
+          </p>
+        </div>
+
+        <div class="container container-fluid">
+          <div class="row gy-4">
+          <!-- Tarjeta 1 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/COMBOS/Screenshot_2025-06-19-04-12-12-153_com.zzkko-edit.jpg"
+                    alt="BISUTERÍA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Detalles<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+           <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/COMBOS/combos 1.jpg"
+                    alt="CONFITURAS Y BEBIDAS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Detalles<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+           <!-- Tarjeta 1 -->
+            <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/COMBOS/be494e7c5a70cb8f3028aabd9ef56b58.jpg"
+                    alt="BISUTERÍA">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Detalles<i
+                      class="bi bi-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tarjeta 2 -->
+           <div class="col-lg-3 col-md-6" data-aos="fade-up"
+              data-aos-delay="100">
+              <div class="blog-card">
+                <div class="blog-img">
+                  <img
+                    src="assets/img/COMBOS/c92794d8f58438b3b85da736c4c5cba9.jpg"
+                    alt="CONFITURAS Y BEBIDAS">
+                  <div class="badge"></div>
+                </div>
+                <div class="blog-content">
+                  <div class="meta">
+                    <span><i class="bi bi-collection"></i> </span>
+                    <span><i class=></i></span>
+                  </div>
+ 
+                  <a href="#" class="read-more">Detalles<i
+                      class="bi bi-arrow-right"></i></a>
+                         
+           </div>
+              </div>
+            </div>
+          <style>  
+                
+              
+
+          <style>
+.tech-service-card {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    background: #fff;
+    position: relative;
+    height: 100%;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.tech-service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 110, 255, 0.15);
+}
+
+.service-image-container {
+    position: relative;
+    height: 180px;
+    overflow: hidden;
+}
+
+.service-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.tech-service-card:hover .service-image {
+    transform: scale(1.08);
+}
+
+.image-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.6) 100%);
+}
+
+.service-content {
+    padding: 22px;
+    position: relative;
+    z-index: 1;
+    background: white;
+}
+
+.icon-container {
+    width: 56px;
+    height: 56px;
+    background: linear-gradient(135deg, #006eff, #00b4ff);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: -38px auto 18px;
+    box-shadow: 0 6px 12px rgba(0, 110, 255, 0.2);
+    transition: all 0.3s ease;
+    transform: rotate(45deg);
+}
+
+.tech-service-card:hover .icon-container {
+    transform: rotate(0deg) scale(1.1);
+    background: linear-gradient(135deg, #00b4ff, #006eff);
+}
+
+.tech-icon {
+    font-size: 22px;
+    color: white;
+    transform: rotate(-45deg);
+    transition: transform 0.3s ease;
+}
+
+.tech-service-card:hover .tech-icon {
+    transform: rotate(0deg);
+}
+
+.tech-service-card h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    text-align: center;
+    color: #1a2a4a;
+}
+
+.tech-service-card p {
+    color: #5a6a7e;
+    margin-bottom: 18px;
+    text-align: center;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.tech-badge {
+    display: inline-block;
+    background: #f0f7ff;
+    color: #006eff;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin: 0 auto;
+    display: table;
+    transition: all 0.3s ease;
+}
+
+.tech-service-card:hover .tech-badge {
+    background: #006eff;
+    color: white;
+}
+
+.tech-hover-effect {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at center, rgba(0, 110, 255, 0.08) 0%, transparent 70%);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.tech-service-card:hover .tech-hover-effect {
+    opacity: 1;
+}
+
+/* Animación para las tarjetas */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-6px); }
+    100% { transform: translateY(0px); }
+}
+
+.tech-service-card {
+    animation: float 5s ease-in-out infinite;
+}
+
+/* Retrasos escalonados para la animación */
+.tech-service-card:nth-child(2) { animation-delay: 0.3s; }
+.tech-service-card:nth-child(3) { animation-delay: 0.6s; }
+.tech-service-card:nth-child(4) { animation-delay: 0.9s; }
+.tech-service-card:nth-child(5) { animation-delay: 1.2s; }
+.tech-service-card:nth-child(6) { animation-delay: 1.5s; }
+.tech-service-card:nth-child(7) { animation-delay: 1.8s; }
+.tech-service-card:nth-child(8) { animation-delay: 2.1s; }
+.tech-service-card:nth-child(9) { animation-delay: 2.4s; }
+.tech-service-card:nth-child(10) { animation-delay: 2.7s; }
+.tech-service-card:nth-child(11) { animation-delay: 3.0s; }
+.tech-service-card:nth-child(12) { animation-delay: 3.3s; }
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .service-image-container {
+        height: 160px;
+    }
+    
+    .service-content {
+        padding: 18px;
+    }
+    
+    .tech-service-card h3 {
+        font-size: 1.2rem;
+    }
+}
+</style>
+
+        </div>
+
+      </section><!-- /Stats Section -->
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact section">
+
+        <!-- Section Title -->
+        <div class="container section-title" data-aos="fade-up">
+          <h2>CONTACTO</h2>
+          <p>¡Encuéntranos en la siguiente dirección!</p>
+        </div><!-- End Section Title -->
+
+        <div class="container" data-aos="fade" data-aos-delay="100">
+
+          <div class="row gy-4">
+
+            <div class="col-lg-4">
+              <div class="info-item d-flex" data-aos="fade-up"
+                data-aos-delay="200">
+                <i class="bi bi-geo-alt flex-shrink-0"></i>
+                <div>
+                  <h3>Dirección</h3>
+                  <p>Calle Lealtad No 557 entre Dragones y Salud. Barrio Chino, Centro Habana. La Habana, Cuba</p>
+                </div>
+              </div><!-- End Info Item -->
+
+              <div class="info-item d-flex" data-aos="fade-up"
+                data-aos-delay="300">
+                <i class="bi bi-telephone flex-shrink-0"></i>
+                <div>
+                  <h3>Teléfono</h3>
+                  <p>+53 78 633 150</p>
+                </div>
+              </div><!-- End Info Item -->
+
+              <div class="info-item d-flex" data-aos="fade-up"
+                data-aos-delay="400">
+                <i class="bi bi-envelope flex-shrink-0"></i>
+                <div>
+                  <h3>Correo</h3>
+                  <p>alitasregalos@gmail.com</p>
+                </div>
+              </div><!-- End Info Item -->
+
+     
+
+    </main>
+
+    <footer id="footer" class="footer position-relative light-background">
+      <div class="container">
+        <h3 class="sitename">ALITAS</h3>
+        <p>TIENDA DE REGALOS</p>
+        <div class="social-links d-flex justify-content-center">
+          <a href><i class="bi bi-twitter-x"></i></a>
+          <a href><i class="bi bi-facebook"></i></a>
+          <a href><i class="bi bi-instagram"></i></a>
+          <a href><i class="bi bi-skype"></i></a>
+          <a href><i class="bi bi-linkedin"></i></a>
+        </div>
+        <div class="container">
+          <div class="copyright">
+            <span></span> <strong class="px-1 sitename">¡Síguenos en nuestras Redes Sociales</strong> <span></span>
+          </div>
+          <div class="credits">
+            <!-- All the links in the footer should remain intact. -->
+            <!-- You can delete the links only if you've purchased the pro version. -->
+            <!-- Licensing information: https://bootstrapmade.com/license/ -->
+            <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+            <a href="https://bootstrapmade.com/"></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll Top -->
+    <a href="#" id="scroll-top"
+      class="scroll-top d-flex align-items-center justify-content-center"><i
+        class="bi bi-arrow-up-short"></i></a>
+
+    <!-- Preloader -->
+    <div id="preloader"></div>
+
+    <div class="custom-cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Vendor JS Files -->
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/php-email-form/validate.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/typed.js/typed.umd.js"></script>
+    <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+    <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+    <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+    <!-- Main JS File -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/cursor.js"></script>
+    <script src="assets/js/particulas.js"></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+
+    <script>
+    $(document).ready(function(){
+        $('.td-carousel').owlCarousel({
+            loop: true,
+            margin: 20,
+            nav: true,
+            dots: false,
+            autoplay: true,
+            autoplayTimeout: 5000,
+            autoplayHoverPause: true,
+            responsive:{
+                0:{
+                    items:1
+                },
+                768:{
+                    items:2
+                },
+                992:{
+                    items:3
+                }
+            }
+        });
+    });
+</script>
+
+  </body>
+
+</html>
